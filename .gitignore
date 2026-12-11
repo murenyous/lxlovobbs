@@ -1,0 +1,33 @@
+# 本地配置与密钥
+/config.php
+/config.local.php
+/.env
+/.env.*
+
+# 运行时数据
+/uploads/*
+!/uploads/.htaccess
+!/uploads/**/.gitkeep
+/storage/*
+!/storage/.gitkeep
+/.tmp/
+/_release_v12/
+
+# 下载与构建产物
+/download/
+/*.zip
+/*.apk
+/android/.gradle/
+/android/.kotlin/
+/android/build/
+/android/app/build/
+/android/local.properties
+/android/.idea/
+/android-tianyue/
+/tianyan/
+/tianyue/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.log

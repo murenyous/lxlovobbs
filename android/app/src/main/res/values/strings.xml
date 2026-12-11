@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">lxlovo</string>
+    <string name="app_website">https://bbs.lxlovo.top</string>
+    <string name="settings">设置</string>
+    <string name="update_log">更新日志</string>
+    <string name="check_update">检查更新</string>
+    <string name="in_app_browser">使用内置浏览器</string>
+    <string name="in_app_browser_desc">站外链接和更新页面优先在 App 内打开；关闭后使用系统浏览器。</string>
+    <string name="next_update">下次更新</string>
+    <string name="update_now">立即更新</string>
+    <string name="force_update">强制更新</string>
+    <string name="installing">安装更新</string>
+    <string name="downloading">正在下载更新</string>
+    <string name="download_failed">下载失败，请重试。</string>
+    <string name="no_update">当前已是最新版本。</string>
+    <string name="about">关于</string>
+    <string name="version">版本</string>
+    <string name="package_name">包名</string>
+    <string name="open_website">打开网站</string>
+    <string name="refresh">刷新</string>
+    <string name="search">搜索</string>
+    <string name="back">返回</string>
+    <string name="open_in_browser">在系统浏览器中打开</string>
+    <string name="update_page">更新页面</string>
+    <string name="update_content">更新内容</string>
+    <string name="cumulative_update">累计更新内容</string>
+    <string name="later">下次更新</string>
+    <string name="retry">重试</string>
+    <string name="cancel">取消</string>
+    <string name="install_unknown_hint">若无法安装，请在系统设置中允许 lxlovo 安装未知应用，然后再次点击安装。</string>
+    <string name="install_update">安装更新</string>
+    <string name="downloaded">更新包已下载完成。</string>
+    <string name="settings_browser_section">浏览</string>
+    <string name="settings_update_section">更新</string>
+    <string name="settings_about_section">关于</string>
+    <string name="clear_cache">清除网页缓存</string>
+    <string name="cache_cleared">网页缓存已清除</string>
+</resources>

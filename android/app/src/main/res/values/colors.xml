@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lxlovo_background">#FBF8FF</color>
+    <color name="lxlovo_surface">#FBF8FF</color>
+    <color name="lxlovo_primary">#4F5BD5</color>
+    <color name="lxlovo_dark_background">#131318</color>
+    <color name="ic_launcher_background">#0B0D3A</color>
+</resources>
