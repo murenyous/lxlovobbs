@@ -1,121 +1,149 @@
-﻿# lxlovobbs 路 lxlovo 璁哄潧
+[![GitHub release](https://img.shields.io/github/v/release/murenyous/lxlovobbs)](https://github.com/murenyous/lxlovobbs/releases/latest)
+[![Download](https://img.shields.io/badge/Download-lxlovo--1.8.1-blue)](https://github.com/murenyous/lxlovobbs/releases/download/v1.8.1/lxlovobbs-1.8.1.zip)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
+# lxlovobbs · lxlovo 论坛
 
 <p align="center">
-  <strong>涓€涓畬鍏ㄥ紑婧愩€佸畬鍏ㄥ厤璐圭殑 PHP 璁哄潧涓庡師鐢?Android 瀹㈡埛绔€?/strong><br>
-  Material 3 路 PHP 8.2 路 MySQL 路 Kotlin + Jetpack Compose
+  <strong>一个完全开源、完全免费的 PHP 论坛与原生 Android 客户端。</strong><br>
+  Material 3 · PHP 8.2 · MySQL · Kotlin + Jetpack Compose
 </p>
 
 <p align="center">
-  <a href="https://bbs.lxlovo.top">鍦ㄧ嚎绔欑偣</a> 路
-  <a href="https://github.com/murenyous">浣滆€?GitHub</a> 路
+  <a href="https://bbs.lxlovo.top">在线站点</a> ·
+  <a href="https://github.com/murenyou">作者 GitHub</a> ·
   <a href="LICENSE">MIT License</a>
 </p>
 
 ---
 
-## 椤圭洰淇℃伅
+## 项目信息
 
-| 椤圭洰 | 鍐呭 |
+| 项目 | 内容 |
 | --- | --- |
-| 涓枃鍚?| lxlovo 璁哄潧 |
-| 浠撳簱鍚?| lxlovobbs |
-| 浣滆€?| **murenyou** |
-| GitHub | https://github.com/murenyous |
-| 閭 | 2728984538@qq.com |
-| 瀹樼綉 | https://bbs.lxlovo.top |
-| 褰撳墠鐗堟湰 | 1.8.1 |
-| 寮€婧愬崗璁?| MIT |
+| 中文名 | lxlovo 论坛 |
+| 仓库名 | lxlovobbs |
+| 作者 | **murenyou** |
+| GitHub | https://github.com/murenyou |
+| 邮箱 | 2728984538@qq.com |
+| 官网 | https://bbs.lxlovo.top |
+| 当前版本 | 1.8.1 |
+| 开源协议 | MIT |
 
-> 鏈」鐩繚鐣欏師浣滆€?**murenyou** 鐨勭讲鍚嶄笌椤圭洰淇℃伅銆備簩娆″紑鍙戣淇濈暀 `LICENSE` 鍜屾湰 README 涓殑浣滆€呬俊鎭€?
+> 本项目保留原作者 **murenyou** 的署名与项目信息。二次开发请保留 `LICENSE` 和本 README 中的作者信息。
+
 ---
 
-## 椤圭洰缁勬垚
+## 项目组成
 
 ```text
 lxlovobbs/
-鈹溾攢鈹€ app/              PHP 搴旂敤灞傦細璺敱銆佹暟鎹簱銆佷笟鍔℃ā鍧?鈹溾攢鈹€ views/            缃戦〉妯℃澘锛圡aterial 3 椋庢牸锛?鈹溾攢鈹€ assets/           缃戦〉 CSS / JS / 鍥剧墖
-鈹溾攢鈹€ android/          鍘熺敓 Android 瀹㈡埛绔紙Kotlin + Jetpack Compose锛?鈹溾攢鈹€ database/         鐗堟湰鍗囩骇 SQL
-鈹溾攢鈹€ scripts/          瀹氭椂浠诲姟鑴氭湰
-鈹溾攢鈹€ install.sql       瀹屾暣瀹夎鏁版嵁搴?鈹溾攢鈹€ index.php         鍓嶅彴鍏ュ彛
-鈹溾攢鈹€ admin.php         鍚庡彴鍏ュ彛
-鈹溾攢鈹€ api.php           App JSON API
-鈹斺攢鈹€ config.example.php 閰嶇疆绀轰緥
+├── app/              PHP 应用层：路由、数据库、业务模块
+├── views/            网页模板（Material 3 风格）
+├── assets/           网页 CSS / JS / 图片
+├── android/          原生 Android 客户端（Kotlin + Jetpack Compose）
+├── database/         版本升级 SQL
+├── scripts/          定时任务脚本
+├── install.sql       完整安装数据库
+├── index.php         前台入口
+├── admin.php         后台入口
+├── api.php           App JSON API
+└── config.example.php 配置示例
 ```
 
-## 鍔熻兘
+## 功能
 
-### 绀惧尯
+### 社区
 
-- 娉ㄥ唽銆佺櫥褰曘€侀偖绠遍獙璇併€佹壘鍥炲瘑鐮?- 鏂囩珷鍙戝竷銆佺紪杈戙€佺偣璧炪€佹敹钘忋€佹墦璧忋€佽瘎璁恒€佸洖澶?- 鏉垮潡銆佺疆椤躲€佺簿鍗庛€佸叧娉ㄤ笌绮変笣
-- 鐢ㄦ埛绛夌骇銆佺粡楠屻€侀噾甯併€佺鍒般€佸媼绔?- 閫氱煡涓績銆佺淇°€佸浘鐗囦笌璇煶绉佷俊
-- 娓告垙涓績銆侀敾閫犮€佹帓琛屾
-- 璐﹀彿鍏宠仈銆佷細鍛樺晢鍩?- 搴旂敤鍟嗗簵锛氬簲鐢ㄥ彂甯冦€佺増鏈€佽瘎鍒嗚瘎璁恒€佹敹钘忋€佷妇鎶ャ€佷笅杞界鐞?
-### 绠＄悊鍚庡彴
+- 注册、登录、邮箱验证、找回密码
+- 文章发布、编辑、点赞、收藏、打赏、评论、回复
+- 板块、置顶、精华、关注与粉丝
+- 用户等级、经验、金币、签到、勋章
+- 通知中心、私信、图片与语音私信
+- 游戏中心、锻造、排行榜
+- 账号关联、会员商城
+- 应用商店：应用发布、版本、评分评论、收藏、举报、下载管理
 
-- 鐢ㄦ埛涓庡唴瀹圭鐞?- 涓炬姤銆佺敵璇夈€佸鏍?- 搴旂敤绠＄悊涓庡簲鐢ㄤ妇鎶?- 鍕嬬珷銆佺珯鐐广€佸浘鏍囥€佹父鎴忔帓琛屾璁剧疆
-- 閭欢銆丼MTP銆丄I 瀹℃牳銆佹敞鍐屽紑鍏崇瓑绯荤粺璁剧疆
+### 管理后台
 
-### Android 瀹㈡埛绔?
-- 鍘熺敓 Kotlin + Jetpack Compose锛屼笉鏄?WebView 濂楀３
-- Material 3 缁勪欢涓庝富棰?- 棣栭〉銆佹枃绔犮€佹垜鐨勪笁鏍忓鑸?- 鏂囩珷銆佽瘎璁恒€佺淇°€侀€氱煡銆佺鍒般€佹帓琛屻€佸晢鍩庛€佹父鎴忋€佸簲鐢?- 鍥剧墖鏌ョ湅銆佽闊虫秷鎭€佷笅杞界鐞嗐€佸簲鐢ㄥ晢搴?- 鍥哄畾绔栧睆
+- 用户与内容管理
+- 举报、申诉、审核
+- 应用管理与应用举报
+- 勋章、站点、图标、游戏排行榜设置
+- 邮件、SMTP、AI 审核、注册开关等系统设置
 
-> 搴旂敤鍟嗗簵鍏ュ彛鍦?1.8.1 鏆傛椂闅愯棌锛屽姛鑳戒繚鐣欏湪銆屾垜鐨?鈫?鎴戠殑搴旂敤銆嶅拰渚ц竟鏍忋€屾垜鐨勫簲鐢ㄣ€嶃€?
-## 鐜瑕佹眰
+### Android 客户端
+
+- 原生 Kotlin + Jetpack Compose，不是 WebView 套壳
+- Material 3 组件与主题
+- 首页、文章、我的三栏导航
+- 文章、评论、私信、通知、签到、排行、商城、游戏、应用
+- 图片查看、语音消息、下载管理、应用商店
+- 固定竖屏
+
+> 应用商店入口在 1.8.1 暂时隐藏，功能保留在「我的 → 我的应用」和侧边栏「我的应用」。
+
+## 环境要求
 
 - PHP 8.2+
 - MySQL 5.7+ / MariaDB 10.4+
-- PHP 鎵╁睍锛歅DO MySQL銆乵bstring銆乧url銆乬d銆乫ileinfo銆乯son
-- Android 鏋勫缓锛欽DK 17銆丄ndroid SDK 35銆丟radle 8.7
+- PHP 扩展：PDO MySQL、mbstring、curl、gd、fileinfo、json
+- Android 构建：JDK 17、Android SDK 35、Gradle 8.7
 
-## 蹇€熼儴缃?
-### 1. 涓婁紶浠ｇ爜
+## 快速部署
 
-灏嗙綉绔欐枃浠朵笂浼犲埌绔欑偣鏍圭洰褰曘€?
-### 2. 閰嶇疆
+### 1. 上传代码
+
+将网站文件上传到站点根目录。
+
+### 2. 配置
 
 ```bash
 cp config.example.php config.php
 ```
 
-缂栬緫 `config.php`锛?
+编辑 `config.php`：
+
 ```php
 'db' => [
     'host' => '127.0.0.1',
     'port' => 3306,
-    'name' => '浣犵殑鏁版嵁搴撳悕',
-    'user' => '浣犵殑鏁版嵁搴撶敤鎴?,
-    'pass' => '浣犵殑鏁版嵁搴撳瘑鐮?,
+    'name' => '你的数据库名',
+    'user' => '你的数据库用户',
+    'pass' => '你的数据库密码',
 ],
-'site_url' => 'https://浣犵殑鍩熷悕',
+'site_url' => 'https://你的域名',
 ```
 
-### 3. 瀵煎叆鏁版嵁搴?
-```bash
-mysql -u浣犵殑鐢ㄦ埛 -p 浣犵殑鏁版嵁搴?< install.sql
-```
-
-鍗囩骇鏃х増鏈細
+### 3. 导入数据库
 
 ```bash
-mysql -u浣犵殑鐢ㄦ埛 -p 浣犵殑鏁版嵁搴?< database/update-1.8.1.sql
+mysql -u你的用户 -p 你的数据库 < install.sql
 ```
 
-### 4. 鐩綍鏉冮檺
+升级旧版本：
+
+```bash
+mysql -u你的用户 -p 你的数据库 < database/update-1.8.1.sql
+```
+
+### 4. 目录权限
 
 ```bash
 chmod -R 775 uploads storage
 ```
 
-### 5. 璁块棶
+### 5. 访问
 
 ```text
-鍓嶅彴锛歨ttps://浣犵殑鍩熷悕/
-鍚庡彴锛歨ttps://浣犵殑鍩熷悕/admin.php
-App API锛歨ttps://浣犵殑鍩熷悕/api.php
+前台：https://你的域名/
+后台：https://你的域名/admin.php
+App API：https://你的域名/api.php
 ```
 
-棣栨杩涘叆鍚庡彴鎸夋彁绀哄垵濮嬪寲绠＄悊鍛樸€?
-## Android 鏋勫缓
+首次进入后台按提示初始化管理员。
+
+## Android 构建
 
 ```bash
 cd android
@@ -123,45 +151,47 @@ echo "sdk.dir=/path/to/android-sdk" > local.properties
 ./gradlew :app:assembleRelease
 ```
 
-APK 杈撳嚭锛?
+APK 输出：
+
 ```text
 android/app/build/outputs/apk/release/app-release.apk
 ```
 
-瀹㈡埛绔?API 鍦板潃鍦?`android/app/build.gradle` 鐨?`BuildConfig` 涓厤缃細
+客户端 API 地址在 `android/app/build.gradle` 的 `BuildConfig` 中配置：
 
 ```gradle
 buildConfigField "String", "SITE_URL", "\"https://bbs.lxlovo.top/\""
 buildConfigField "String", "API_URL", "\"https://bbs.lxlovo.top/api.php\""
 ```
 
-## 瀹氭椂浠诲姟
+## 定时任务
 
 ```cron
 */10 * * * * php /path/to/scripts/ai-cron.php
 0 3 * * * php /path/to/scripts/audit-cleanup.php
 ```
 
-## 瀹夊叏
+## 安全
 
-- 涓嶈鎻愪氦 `config.php`銆佹暟鎹簱瀵嗙爜銆丼MTP 瀵嗙爜銆丄PI Key
-- `uploads/` 鍙厑璁镐笂浼犵櫧鍚嶅崟绫诲瀷
-- 鐢熶骇鐜鍏抽棴 `debug`
-- 寤鸿鍚敤 HTTPS
-- 鍙戠幇瀹夊叏闂璇风涓嬭仈绯讳綔鑰咃紝涓嶈鍏紑 Issue 鎶湶鍒╃敤缁嗚妭
+- 不要提交 `config.php`、数据库密码、SMTP 密码、API Key
+- `uploads/` 只允许上传白名单类型
+- 生产环境关闭 `debug`
+- 建议启用 HTTPS
+- 发现安全问题请私下联系作者，不要公开 Issue 披露利用细节
 
-## 璐＄尞
+## 贡献
 
-娆㈣繋鎻愪氦 Issue 鍜?Pull Request銆?
-1. Fork 浠撳簱
-2. 鍒涘缓鍒嗘敮锛歚git checkout -b feature/your-feature`
-3. 鎻愪氦锛歚git commit -m "feat: your feature"`
-4. 鎺ㄩ€佸苟鍙戣捣 Pull Request
+欢迎提交 Issue 和 Pull Request。
 
-## 寮€婧愬崗璁?
-[MIT License](LICENSE) 漏 2026 murenyou
+1. Fork 仓库
+2. 创建分支：`git checkout -b feature/your-feature`
+3. 提交：`git commit -m "feat: your feature"`
+4. 推送并发起 Pull Request
+
+## 开源协议
+
+[MIT License](LICENSE) © 2026 murenyou
 
 ---
 
-<p align="center">濡傛灉杩欎釜椤圭洰瀵逛綘鏈夊府鍔╋紝娆㈣繋 Star 猸?/p>
-
+<p align="center">如果这个项目对你有帮助，欢迎 Star ⭐</p>
