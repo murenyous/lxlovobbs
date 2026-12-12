@@ -750,11 +750,6 @@ private fun PostActions(
     onReward: () -> Unit,
     onComment: () -> Unit,
 ) {
-    val likeScale by animateFloatAsState(
-        targetValue = if (post.liked) 1.18f else 1f,
-        animationSpec = spring(dampingRatio = Spring.DampingRatioMediumBouncy),
-        label = "likeScale",
-    )
     val favoriteScale by animateFloatAsState(
         targetValue = if (post.favorited) 1.12f else 1f,
         animationSpec = spring(dampingRatio = Spring.DampingRatioMediumBouncy),
@@ -764,16 +759,7 @@ private fun PostActions(
         horizontalArrangement = Arrangement.spacedBy(8.dp),
         verticalArrangement = Arrangement.spacedBy(8.dp),
     ) {
-        FilledTonalButton(onClick = onLike) {
-            Icon(
-                if (post.liked) Icons.Outlined.Favorite else Icons.Outlined.FavoriteBorder,
-                contentDescription = null,
-                modifier = Modifier.size(18.dp).scale(likeScale),
-                tint = if (post.liked) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSecondaryContainer,
-            )
-            Spacer(Modifier.width(5.dp))
-            Text(if (post.liked) "已赞 ${post.likes}" else "点赞 ${post.likes}")
-        }
+        com.bbs.lxlovo.top.ui.LikeBurstButton(post.liked, post.likes, onLike)
         FilledTonalButton(onClick = onFavorite) {
             Icon(
                 Icons.Outlined.FavoriteBorder,

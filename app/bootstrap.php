@@ -4,7 +4,7 @@ define('LXL_ROOT', dirname(__DIR__));
 define('LXL_APP', __DIR__);
 define('LXL_VIEWS', LXL_ROOT . '/views');
 define('LXL_UPLOADS', LXL_ROOT . '/uploads');
-define('LXL_VERSION', '1.8.1');
+define('LXL_VERSION', '1.8.3');
 
 $GLOBALS['lxl_config'] = require dirname(__DIR__) . '/config.php';
 $appConfig = $GLOBALS['lxl_config']['app'];

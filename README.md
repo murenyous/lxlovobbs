@@ -27,7 +27,7 @@
 | GitHub | https://github.com/murenyou |
 | 邮箱 | 2728984538@qq.com |
 | 官网 | https://bbs.lxlovo.top |
-| 当前版本 | 1.8.1 |
+| 当前版本 | 1.8.3 |
 | 开源协议 | MIT |
 
 > 本项目保留原作者 **murenyou** 的署名与项目信息。二次开发请保留 `LICENSE` 和本 README 中的作者信息。

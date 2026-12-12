@@ -49,6 +49,12 @@ import androidx.compose.material.icons.outlined.StarOutline
 import androidx.compose.material.icons.outlined.ThumbUp
 import androidx.compose.material.icons.outlined.Verified
 import androidx.compose.material.icons.outlined.Visibility
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.animation.core.animateDpAsState
+import androidx.compose.foundation.layout.offset
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
@@ -452,16 +458,38 @@ fun ShimmerBox(
     shape: Shape = RoundedCornerShape(8.dp),
 ) {
     val transition = rememberInfiniteTransition(label = "shimmer")
-    val alpha by transition.animateFloat(
-        initialValue = 0.28f,
-        targetValue = 0.62f,
+    val phase by transition.animateFloat(
+        initialValue = 0f,
+        targetValue = 1f,
         animationSpec = infiniteRepeatable(
-            animation = tween(850, easing = LinearEasing),
-            repeatMode = RepeatMode.Reverse,
+            animation = tween(1500, easing = LinearEasing),
+            repeatMode = RepeatMode.Restart,
         ),
-        label = "shimmerAlpha",
+        label = "shimmerPhase",
     )
-    Box(modifier = modifier.background(MaterialTheme.colorScheme.surfaceVariant.copy(alpha = alpha), shape))
+    val base = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.42f)
+    val highlight = MaterialTheme.colorScheme.surface.copy(alpha = 0.72f)
+    val brush = Brush.linearGradient(
+        colors = listOf(base, highlight, base),
+        start = Offset(x = phase * 1100f - 550f, y = 0f),
+        end = Offset(x = phase * 1100f - 250f, y = 260f),
+    )
+    Box(modifier = modifier.background(brush, shape))
+}
+
+@Composable
+fun RevealOnLoad(
+    index: Int,
+    content: @Composable () -> Unit,
+) {
+    var visible by remember { mutableStateOf(false) }
+    LaunchedEffect(Unit) {
+        kotlinx.coroutines.delay((index.coerceAtMost(12) * 60L))
+        visible = true
+    }
+    val alpha by animateFloatAsState(if (visible) 1f else 0f, tween(260), label = "revealAlpha")
+    val offset by animateDpAsState(if (visible) 0.dp else 8.dp, tween(260), label = "revealOffset")
+    Box(Modifier.graphicsLayer { this.alpha = alpha }.offset(y = offset)) { content() }
 }
 
 @Composable

@@ -19,6 +19,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.ExpandLess
@@ -304,8 +305,10 @@ fun PostsScreen(
                             BoardHeaderCard(selectedBoard, onUserClick)
                         }
                     }
-                    items(posts, key = { it.id }) { post ->
-                        PostCard(post, { onPostClick(post.id) }, onUserClick)
+                    itemsIndexed(posts, key = { _, post -> post.id }) { index, post ->
+                        com.bbs.lxlovo.top.ui.RevealOnLoad(index) {
+                            PostCard(post, { onPostClick(post.id) }, onUserClick)
+                        }
                     }
                     item {
                         if (page < pages) {

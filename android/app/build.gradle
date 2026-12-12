@@ -12,8 +12,8 @@ android {
         applicationId "com.bbs.lxlovo.top"
         minSdk 24
         targetSdk 35
-        versionCode 152
-        versionName "1.8.1"
+        versionCode 154
+        versionName "1.8.3"
         buildConfigField "String", "SITE_URL", "\"https://bbs.lxlovo.top/\""
         buildConfigField "String", "API_URL", "\"https://bbs.lxlovo.top/api.php\""
     }

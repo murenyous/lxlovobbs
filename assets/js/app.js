@@ -793,3 +793,35 @@
         });
     }
 })();
+
+/* 1.8.3 信息流渐入 + 点赞爆裂 */
+(function () {
+  function initReveal() {
+    const cards = document.querySelectorAll('.post-card, .app-card, .feed-card');
+    cards.forEach((el, i) => {
+      if (!el.classList.contains('lx-reveal')) {
+        el.classList.add('lx-reveal');
+        setTimeout(() => el.classList.add('is-in'), Math.min(i, 12) * 60);
+      }
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initReveal); else initReveal();
+  document.addEventListener('click', (event) => {
+    const btn = event.target.closest('.js-post-like');
+    if (!btn || btn.dataset.bursting === '1') return;
+    btn.dataset.bursting = '1';
+    btn.classList.add('is-burst');
+    const colors = ['#ff5a5f', '#ffc857', '#4f5bd5', '#37c978'];
+    for (let i = 0; i < 8; i++) {
+      const dot = document.createElement('span');
+      dot.className = 'lx-like-particle';
+      const angle = (i * 45 - 90) * Math.PI / 180;
+      dot.style.setProperty('--dx', (Math.cos(angle) * 26).toFixed(1) + 'px');
+      dot.style.setProperty('--dy', (Math.sin(angle) * 26).toFixed(1) + 'px');
+      dot.style.background = colors[i % colors.length];
+      btn.appendChild(dot);
+      setTimeout(() => dot.remove(), 650);
+    }
+    setTimeout(() => { btn.classList.remove('is-burst'); btn.dataset.bursting = '0'; }, 650);
+  });
+})();

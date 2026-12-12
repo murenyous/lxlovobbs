@@ -90,6 +90,8 @@ fun ComposePostScreen(
     var uploadingCover by remember { mutableStateOf(false) }
     var uploadingImage by remember { mutableStateOf(false) }
     var uploadProgress by remember { mutableStateOf("") }
+    var coverPercent by remember { mutableStateOf(0) }
+    var imagePercent by remember { mutableStateOf(0) }
     var loadingBoards by remember { mutableStateOf(true) }
     var posting by remember { mutableStateOf(false) }
     var error by remember { mutableStateOf<String?>(null) }
@@ -430,9 +432,13 @@ fun ComposePostScreen(
                     modifier = Modifier.fillMaxWidth(),
                 ) {
                     if (uploadingImage) {
-                        CircularProgressIndicator(Modifier.size(16.dp), strokeWidth = 2.dp)
+                        CircularProgressIndicator(
+                            progress = { imagePercent / 100f },
+                            modifier = Modifier.size(20.dp),
+                            strokeWidth = 2.5.dp,
+                        )
                         Spacer(Modifier.width(8.dp))
-                        Text("上传中 $uploadProgress")
+                        Text("上传中 $imagePercent% · $uploadProgress")
                     } else {
                         Text("上传正文图片（可多选）")
                     }

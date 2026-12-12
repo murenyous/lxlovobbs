@@ -6522,3 +6522,18 @@ ul, ol {
 .chat-attach__row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .chat-attach__row input[type=file] { flex: 1; font-size: 12px; }
 .icon-btn--attach { width: 44px; height: 44px; border-radius: 50%; font-size: 20px; }
+
+/* 1.8.3 feed reveal / skeleton / like burst */
+.lx-reveal { opacity: 0; transform: translateY(8px); transition: opacity .28s ease, transform .28s ease; }
+.lx-reveal.is-in { opacity: 1; transform: translateY(0); }
+.lx-skeleton { position: relative; overflow: hidden; background: var(--surface-container); border-radius: 22px; }
+.lx-skeleton::after { content: ""; position: absolute; inset: 0; background: linear-gradient(105deg, transparent 25%, rgba(255,255,255,.65) 48%, transparent 70%); transform: translateX(-120%); animation: lx-sweep 1.5s linear infinite; }
+@keyframes lx-sweep { to { transform: translateX(120%); } }
+.lx-skeleton .bar { height: 14px; border-radius: 999px; background: var(--surface-container-high, #e9e7ef); margin: 10px 16px; }
+.lx-skeleton .bar.title { height: 18px; width: 70%; }
+.lx-skeleton .block { height: 96px; width: 96px; border-radius: 16px; background: var(--surface-container-high, #e9e7ef); float: right; margin: 10px 16px; }
+.js-post-like { position: relative; }
+.js-post-like.is-burst .js-like-icon { animation: lx-like-burst .6s cubic-bezier(.34,1.56,.64,1); color: #e5484d !important; }
+@keyframes lx-like-burst { 0% { transform: scale(1); } 15% { transform: scale(.8); } 38% { transform: scale(1.2); } 72% { transform: scale(1); } 100% { transform: scale(1); } }
+.lx-like-particle { position: absolute; left: 50%; top: 50%; width: 6px; height: 6px; border-radius: 50%; pointer-events: none; animation: lx-particle .6s ease-out forwards; }
+@keyframes lx-particle { from { transform: translate(-50%,-50%) scale(1); opacity: 1; } to { transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(.3); opacity: 0; } }
